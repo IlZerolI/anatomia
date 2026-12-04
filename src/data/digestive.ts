@@ -565,11 +565,49 @@ export const DIGESTIVE: Structure[] = [
       { id: 'vagus-nerve', kind: 'adjacent' },
     ],
     parts: [
-      // The parotid is a broad, thin wedge moulded to the ramus of the mandible
-      // and the masseter, not a ball: it is narrow side to side and extends up
-      // in front of the ear and back behind the jaw.
-      { shape: { kind: 'ellipsoid', radii: [0.012, 0.03, 0.022] }, position: [0.058, 0.575, 0.008], rotation: [0, 0.2, 0] },
-      { shape: { kind: 'ellipsoid', radii: [0.012, 0.03, 0.022] }, position: [-0.058, 0.575, 0.008], rotation: [0, -0.2, 0] },
+      // The parotid is a wedge, not a ball. Its main lobe is thin from side to
+      // side and deep front to back, moulded into the retromandibular fossa
+      // behind the ramus; it is widest at the base by the ear and tapers to a
+      // rounded lower pole over the angle of the jaw.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.056, 0.653, -0.005],
+            [0.059, 0.639, 0.004],
+            [0.06, 0.623, 0.011],
+            [0.057, 0.607, 0.014],
+            [0.055, 0.597, 0.007],
+          ],
+          radii: [0.009, 0.016],
+          radiiEnd: [0.006, 0.009],
+          profile: [0.9, 1, 0.95, 0.8, 0.55],
+          flat: 2.2,
+          segments: 26,
+          radialSegments: 18,
+        },
+        mirror: true,
+      },
+      // The superficial part is the tongue of gland that spreads forward over
+      // the masseter: a broad, flat sheet rather than another lobe, ending at
+      // the anterior border of the muscle.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.053, 0.638, 0.014],
+            [0.051, 0.633, 0.022],
+            [0.049, 0.628, 0.03],
+            [0.046, 0.624, 0.036],
+          ],
+          radii: [0.011, 0.006],
+          radiiEnd: [0.006, 0.004],
+          profile: [1, 0.95, 0.8, 0.5],
+          segments: 20,
+          radialSegments: 16,
+        },
+        mirror: true,
+      },
     ],
   },
   {
@@ -602,8 +640,47 @@ export const DIGESTIVE: Structure[] = [
       { id: 'mandible', kind: 'adjacent' },
     ],
     parts: [
-      { shape: { kind: 'ellipsoid', radii: [0.012, 0.011, 0.02] }, position: [0.045, 0.545, 0.042], rotation: [0, 0.1, 0] },
-      { shape: { kind: 'ellipsoid', radii: [0.012, 0.011, 0.02] }, position: [-0.045, 0.545, 0.042], rotation: [0, -0.1, 0] },
+      // The superficial part is an elongated, flattened gland folded under the
+      // body of the mandible: longest front to back, deep above and tapering as
+      // it meets the sublingual region in front.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.051, 0.576, 0.012],
+            [0.047, 0.574, 0.026],
+            [0.04, 0.572, 0.038],
+            [0.031, 0.571, 0.046],
+            [0.026, 0.574, 0.05],
+          ],
+          radii: [0.012, 0.008],
+          radiiEnd: [0.006, 0.005],
+          profile: [0.65, 1, 1, 0.9, 0.55],
+          flat: 2.4,
+          segments: 26,
+          radialSegments: 18,
+        },
+        mirror: true,
+      },
+      // The deep part hooks around the posterior free border of mylohyoid and
+      // lies above it against the floor of the mouth.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.048, 0.579, 0.014],
+            [0.043, 0.583, 0.024],
+            [0.037, 0.583, 0.032],
+          ],
+          radii: [0.007, 0.0045],
+          radiiEnd: [0.0045, 0.003],
+          profile: [0.9, 1, 0.65],
+          flat: 2.2,
+          segments: 16,
+          radialSegments: 14,
+        },
+        mirror: true,
+      },
     ],
   },
   {

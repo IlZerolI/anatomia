@@ -87,11 +87,63 @@ export const ENDOCRINE: Structure[] = [
       { id: 'vagus-nerve', kind: 'adjacent', note: 'The recurrent laryngeal nerve runs in the tracheo-oesophageal groove' },
     ],
     parts: [
-      // Each lobe is flattened against the trachea rather than rounded, so the
-      // gland reads as a thyroid wrapping the airway instead of a bead on it.
-      { shape: { kind: 'ellipsoid', radii: [0.012, 0.026, 0.008] }, position: [0.015, 0.53, 0.042], rotation: [0, 0, 0.12] },
-      { shape: { kind: 'ellipsoid', radii: [0.012, 0.026, 0.008] }, position: [-0.015, 0.53, 0.042], rotation: [0, 0, -0.12] },
-      { shape: { kind: 'box', size: [0.018, 0.012, 0.008] }, position: [0, 0.518, 0.047] },
+      // Each lobe is a pear, not a bead: narrow at the apex against the thyroid
+      // cartilage, broad and deep at the lower pole, with a rounded rectangular
+      // section so the gland lies flattened against the trachea and bulges
+      // forward rather than reading as a sphere.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.0175, 0.557, 0.045],
+            [0.02, 0.543, 0.0475],
+            [0.021, 0.529, 0.048],
+            [0.02, 0.515, 0.0475],
+            [0.0175, 0.503, 0.045],
+          ],
+          radii: [0.0078, 0.0075],
+          radiiEnd: [0.006, 0.0055],
+          profile: [0.4, 0.85, 1, 1, 0.7],
+          flat: 2.6,
+          segments: 28,
+          radialSegments: 20,
+        },
+        mirror: true,
+      },
+      // Isthmus: a rounded bar across the midline in front of the second and
+      // third tracheal rings, continuous with the lower part of each lobe.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [-0.014, 0.515, 0.05],
+            [0, 0.5135, 0.0545],
+            [0.014, 0.515, 0.05],
+          ],
+          radii: [0.0065, 0.0042],
+          radiiEnd: [0.0055, 0.004],
+          flat: 3,
+          segments: 16,
+          radialSegments: 16,
+        },
+      },
+      // Pyramidal lobe: the small upward tail from the isthmus that around a
+      // third of people retain.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.005, 0.518, 0.053],
+            [0.004, 0.528, 0.05],
+            [0.003, 0.538, 0.046],
+          ],
+          radii: [0.0045, 0.0035],
+          radiiEnd: [0.0015, 0.001],
+          profile: [1, 0.8, 0.4],
+          segments: 14,
+          radialSegments: 12,
+        },
+      },
     ],
   },
   {

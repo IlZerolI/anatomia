@@ -49,8 +49,101 @@ export const RESPIRATORY: Structure[] = [
       { id: 'skull', kind: 'contains' },
     ],
     parts: [
-      { shape: { kind: 'ellipsoid', radii: [0.021, 0.019, 0.028] }, position: [0.014, 0.664, 0.056] },
-      { shape: { kind: 'ellipsoid', radii: [0.021, 0.019, 0.028] }, position: [-0.014, 0.664, 0.056] },
+      // Each half of the cavity is an air passage, not a bubble: tall and narrow,
+      // running from the nostril up and back to the choana, widest at the middle
+      // where the meatuses open beneath the conchae.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.012, 0.648, 0.08],
+            [0.013, 0.654, 0.064],
+            [0.013, 0.66, 0.05],
+            [0.013, 0.665, 0.038],
+            [0.011, 0.667, 0.026],
+          ],
+          radii: [0.015, 0.008],
+          radiiEnd: [0.011, 0.007],
+          profile: [0.65, 0.95, 1, 0.95, 0.8],
+          flat: 2.4,
+          segments: 28,
+          radialSegments: 20,
+        },
+        mirror: true,
+      },
+      // The nasal septum divides the two halves and forms the medial wall of
+      // each passage.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0, 0.66, 0.086],
+            [0, 0.662, 0.07],
+            [0, 0.664, 0.054],
+            [0, 0.666, 0.038],
+            [0, 0.668, 0.028],
+          ],
+          radii: [0.017, 0.0016],
+          radiiEnd: [0.012, 0.0012],
+          profile: [0.75, 1, 1, 1, 0.85],
+          flat: 5,
+          segments: 24,
+          radialSegments: 14,
+        },
+      },
+      // Three conchae per side: curled shelves that spring from the lateral
+      // wall and roll down and medially over a meatus.
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.022, 0.643, 0.068],
+            [0.023, 0.641, 0.056],
+            [0.021, 0.643, 0.044],
+            [0.017, 0.647, 0.034],
+          ],
+          radii: [0.0055, 0.0035],
+          radiiEnd: [0.0025, 0.0018],
+          profile: [0.55, 1, 1, 0.5],
+          segments: 22,
+          radialSegments: 14,
+        },
+        mirror: true,
+      },
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.021, 0.655, 0.064],
+            [0.022, 0.654, 0.052],
+            [0.02, 0.656, 0.042],
+            [0.016, 0.66, 0.034],
+          ],
+          radii: [0.005, 0.003],
+          radiiEnd: [0.0022, 0.0016],
+          profile: [0.55, 1, 1, 0.5],
+          segments: 20,
+          radialSegments: 14,
+        },
+        mirror: true,
+      },
+      {
+        shape: {
+          kind: 'sweep',
+          points: [
+            [0.018, 0.668, 0.06],
+            [0.019, 0.667, 0.05],
+            [0.017, 0.669, 0.042],
+            [0.014, 0.672, 0.036],
+          ],
+          radii: [0.004, 0.0026],
+          radiiEnd: [0.0018, 0.0014],
+          profile: [0.55, 1, 1, 0.5],
+          segments: 18,
+          radialSegments: 12,
+        },
+        mirror: true,
+      },
     ],
   },
   {

@@ -1,0 +1,674 @@
+[
+  {
+    "parent": "descending aorta",
+    "parentFma": "FMA3784",
+    "child": "abdominal aorta",
+    "childFma": "FMA3789"
+  },
+  {
+    "parent": "descending aorta",
+    "parentFma": "FMA3784",
+    "child": "descending thoracic aorta",
+    "childFma": "FMA87217"
+  },
+  {
+    "parent": "brachiocephalic artery",
+    "parentFma": "FMA3932",
+    "child": "right common carotid artery",
+    "childFma": "FMA3941"
+  },
+  {
+    "parent": "brachiocephalic artery",
+    "parentFma": "FMA3932",
+    "child": "right subclavian artery",
+    "childFma": "FMA3953"
+  },
+  {
+    "parent": "right common carotid artery",
+    "parentFma": "FMA3941",
+    "child": "right internal carotid artery",
+    "childFma": "FMA3949"
+  },
+  {
+    "parent": "right internal carotid artery",
+    "parentFma": "FMA3949",
+    "child": "right ophthalmic artery",
+    "childFma": "FMA49869"
+  },
+  {
+    "parent": "right internal carotid artery",
+    "parentFma": "FMA3949",
+    "child": "right anterior cerebral artery",
+    "childFma": "FMA50029"
+  },
+  {
+    "parent": "right internal carotid artery",
+    "parentFma": "FMA3949",
+    "child": "right anterior choroidal artery",
+    "childFma": "FMA50088"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right vertebral artery",
+    "childFma": "FMA3958"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right internal thoracic artery",
+    "childFma": "FMA3969"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right lateral thoracic artery",
+    "childFma": "FMA22675"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right subscapular artery",
+    "childFma": "FMA22678"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right anterior circumflex humeral artery",
+    "childFma": "FMA22682"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right posterior circumflex humeral artery",
+    "childFma": "FMA22685"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right radial artery",
+    "childFma": "FMA22733"
+  },
+  {
+    "parent": "right subclavian artery",
+    "parentFma": "FMA3953",
+    "child": "right ulnar artery",
+    "childFma": "FMA22797"
+  },
+  {
+    "parent": "right vertebral artery",
+    "parentFma": "FMA3958",
+    "child": "right posterior inferior cerebellar artery",
+    "childFma": "FMA50519"
+  },
+  {
+    "parent": "right vertebral artery",
+    "parentFma": "FMA3958",
+    "child": "right anterior spinal artery",
+    "childFma": "FMA50532"
+  },
+  {
+    "parent": "right vertebral artery",
+    "parentFma": "FMA3958",
+    "child": "basilar artery",
+    "childFma": "FMA50542"
+  },
+  {
+    "parent": "right internal thoracic artery",
+    "parentFma": "FMA3969",
+    "child": "right superior epigastric artery",
+    "childFma": "FMA3988"
+  },
+  {
+    "parent": "right internal thoracic artery",
+    "parentFma": "FMA3969",
+    "child": "right musculophrenic artery",
+    "childFma": "FMA10692"
+  },
+  {
+    "parent": "left common carotid artery",
+    "parentFma": "FMA4058",
+    "child": "left internal carotid artery",
+    "childFma": "FMA4062"
+  },
+  {
+    "parent": "left internal carotid artery",
+    "parentFma": "FMA4062",
+    "child": "left ophthalmic artery",
+    "childFma": "FMA49870"
+  },
+  {
+    "parent": "left internal carotid artery",
+    "parentFma": "FMA4062",
+    "child": "left anterior cerebral artery",
+    "childFma": "FMA50030"
+  },
+  {
+    "parent": "left internal carotid artery",
+    "parentFma": "FMA4062",
+    "child": "left anterior choroidal artery",
+    "childFma": "FMA50089"
+  },
+  {
+    "parent": "left vertebral artery",
+    "parentFma": "FMA4066",
+    "child": "left posterior inferior cerebellar artery",
+    "childFma": "FMA50520"
+  },
+  {
+    "parent": "left internal thoracic artery",
+    "parentFma": "FMA4068",
+    "child": "left musculophrenic artery",
+    "childFma": "FMA4077"
+  },
+  {
+    "parent": "left internal thoracic artery",
+    "parentFma": "FMA4068",
+    "child": "left superior epigastric artery",
+    "childFma": "FMA4083"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left vertebral artery",
+    "childFma": "FMA4066"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left internal thoracic artery",
+    "childFma": "FMA4068"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left lateral thoracic artery",
+    "childFma": "FMA22676"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left subscapular artery",
+    "childFma": "FMA22679"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left anterior circumflex humeral artery",
+    "childFma": "FMA22683"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left posterior circumflex humeral artery",
+    "childFma": "FMA22687"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left deep brachial artery",
+    "childFma": "FMA22697"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left superior ulnar collateral artery",
+    "childFma": "FMA22708"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left inferior ulnar collateral artery",
+    "childFma": "FMA22713"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left radial artery",
+    "childFma": "FMA22734"
+  },
+  {
+    "parent": "left subclavian artery",
+    "parentFma": "FMA4694",
+    "child": "left ulnar artery",
+    "childFma": "FMA22798"
+  },
+  {
+    "parent": "pancreas",
+    "parentFma": "FMA7198",
+    "child": "pancreatic duct tree",
+    "childFma": "FMA63103"
+  },
+  {
+    "parent": "pancreas",
+    "parentFma": "FMA7198",
+    "child": "parenchyma of pancreas",
+    "childFma": "FMA63120"
+  },
+  {
+    "parent": "right anterior segmental artery",
+    "parentFma": "FMA8620",
+    "child": "posterior branch of right anterior segmental artery",
+    "childFma": "FMA68677"
+  },
+  {
+    "parent": "right anterior segmental artery",
+    "parentFma": "FMA8620",
+    "child": "anterior branch of right anterior segmental artery",
+    "childFma": "FMA68683"
+  },
+  {
+    "parent": "right anterior segmental vein",
+    "parentFma": "FMA8662",
+    "child": "superior part of right anterior segmental vein",
+    "childFma": "FMA68926"
+  },
+  {
+    "parent": "right anterior segmental vein",
+    "parentFma": "FMA8662",
+    "child": "inferior part of right anterior segmental vein",
+    "childFma": "FMA68928"
+  },
+  {
+    "parent": "left transverse cervical artery",
+    "parentFma": "FMA10682",
+    "child": "left dorsal scapular artery",
+    "childFma": "FMA10552"
+  },
+  {
+    "parent": "left transverse cervical artery",
+    "parentFma": "FMA10682",
+    "child": "left superficial cervical artery",
+    "childFma": "FMA10683"
+  },
+  {
+    "parent": "right transverse cervical artery",
+    "parentFma": "FMA10699",
+    "child": "right dorsal scapular artery",
+    "childFma": "FMA4057"
+  },
+  {
+    "parent": "right transverse cervical artery",
+    "parentFma": "FMA10699",
+    "child": "right superficial cervical artery",
+    "childFma": "FMA10700"
+  },
+  {
+    "parent": "right common iliac artery",
+    "parentFma": "FMA14765",
+    "child": "right external iliac artery",
+    "childFma": "FMA18806"
+  },
+  {
+    "parent": "right common iliac artery",
+    "parentFma": "FMA14765",
+    "child": "right internal iliac artery",
+    "childFma": "FMA18809"
+  },
+  {
+    "parent": "left common iliac artery",
+    "parentFma": "FMA14766",
+    "child": "left external iliac artery",
+    "childFma": "FMA18807"
+  },
+  {
+    "parent": "left common iliac artery",
+    "parentFma": "FMA14766",
+    "child": "left internal iliac artery",
+    "childFma": "FMA18810"
+  },
+  {
+    "parent": "right portal vein",
+    "parentFma": "FMA15414",
+    "child": "trunk of right portal vein",
+    "childFma": "FMA82695"
+  },
+  {
+    "parent": "right portal vein",
+    "parentFma": "FMA15414",
+    "child": "caudate lobe branch of right portal vein",
+    "childFma": "FMA82706"
+  },
+  {
+    "parent": "left portal vein",
+    "parentFma": "FMA15415",
+    "child": "caudate lobe branch of left portal vein",
+    "childFma": "FMA15425"
+  },
+  {
+    "parent": "left portal vein",
+    "parentFma": "FMA15415",
+    "child": "trunk of left portal vein",
+    "childFma": "FMA82697"
+  },
+  {
+    "parent": "right external iliac artery",
+    "parentFma": "FMA18806",
+    "child": "right inferior epigastric artery",
+    "childFma": "FMA20688"
+  },
+  {
+    "parent": "right external iliac artery",
+    "parentFma": "FMA18806",
+    "child": "right anterior tibial artery",
+    "childFma": "FMA43896"
+  },
+  {
+    "parent": "right external iliac artery",
+    "parentFma": "FMA18806",
+    "child": "right posterior tibial artery",
+    "childFma": "FMA43898"
+  },
+  {
+    "parent": "right external iliac artery",
+    "parentFma": "FMA18806",
+    "child": "right femoral artery",
+    "childFma": "FMA70249"
+  },
+  {
+    "parent": "right external iliac artery",
+    "parentFma": "FMA18806",
+    "child": "right popliteal artery",
+    "childFma": "FMA77380"
+  },
+  {
+    "parent": "left external iliac artery",
+    "parentFma": "FMA18807",
+    "child": "left inferior epigastric artery",
+    "childFma": "FMA20689"
+  },
+  {
+    "parent": "left external iliac artery",
+    "parentFma": "FMA18807",
+    "child": "left anterior tibial artery",
+    "childFma": "FMA43897"
+  },
+  {
+    "parent": "left external iliac artery",
+    "parentFma": "FMA18807",
+    "child": "left posterior tibial artery",
+    "childFma": "FMA43899"
+  },
+  {
+    "parent": "left external iliac artery",
+    "parentFma": "FMA18807",
+    "child": "left femoral artery",
+    "childFma": "FMA70250"
+  },
+  {
+    "parent": "left external iliac artery",
+    "parentFma": "FMA18807",
+    "child": "left popliteal artery",
+    "childFma": "FMA77381"
+  },
+  {
+    "parent": "right subscapular artery",
+    "parentFma": "FMA22678",
+    "child": "right circumflex scapular artery",
+    "childFma": "FMA23180"
+  },
+  {
+    "parent": "right subscapular artery",
+    "parentFma": "FMA22678",
+    "child": "right thoracodorsal artery",
+    "childFma": "FMA66321"
+  },
+  {
+    "parent": "left subscapular artery",
+    "parentFma": "FMA22679",
+    "child": "left circumflex scapular artery",
+    "childFma": "FMA23181"
+  },
+  {
+    "parent": "left subscapular artery",
+    "parentFma": "FMA22679",
+    "child": "left thoracodorsal artery",
+    "childFma": "FMA66322"
+  },
+  {
+    "parent": "right radial artery",
+    "parentFma": "FMA22733",
+    "child": "right radial recurrent artery",
+    "childFma": "FMA22764"
+  },
+  {
+    "parent": "right radial artery",
+    "parentFma": "FMA22733",
+    "child": "dorsal carpal branch of right radial artery",
+    "childFma": "FMA22772"
+  },
+  {
+    "parent": "left radial artery",
+    "parentFma": "FMA22734",
+    "child": "left radial recurrent artery",
+    "childFma": "FMA22766"
+  },
+  {
+    "parent": "left radial artery",
+    "parentFma": "FMA22734",
+    "child": "dorsal carpal branch of left radial artery",
+    "childFma": "FMA22773"
+  },
+  {
+    "parent": "right ulnar artery",
+    "parentFma": "FMA22797",
+    "child": "right anterior ulnar recurrent artery",
+    "childFma": "FMA22801"
+  },
+  {
+    "parent": "right ulnar artery",
+    "parentFma": "FMA22797",
+    "child": "right posterior ulnar recurrent artery",
+    "childFma": "FMA22804"
+  },
+  {
+    "parent": "right ulnar artery",
+    "parentFma": "FMA22797",
+    "child": "right common interosseous artery",
+    "childFma": "FMA22807"
+  },
+  {
+    "parent": "right ulnar artery",
+    "parentFma": "FMA22797",
+    "child": "right dorsal carpal branch of ulnar artery",
+    "childFma": "FMA22821"
+  },
+  {
+    "parent": "left ulnar artery",
+    "parentFma": "FMA22798",
+    "child": "left anterior ulnar recurrent artery",
+    "childFma": "FMA22802"
+  },
+  {
+    "parent": "left ulnar artery",
+    "parentFma": "FMA22798",
+    "child": "left posterior ulnar recurrent artery",
+    "childFma": "FMA22805"
+  },
+  {
+    "parent": "left ulnar artery",
+    "parentFma": "FMA22798",
+    "child": "left common interosseous artery",
+    "childFma": "FMA22808"
+  },
+  {
+    "parent": "left ulnar artery",
+    "parentFma": "FMA22798",
+    "child": "left dorsal carpal branch of ulnar artery",
+    "childFma": "FMA22822"
+  },
+  {
+    "parent": "right common interosseous artery",
+    "parentFma": "FMA22807",
+    "child": "right anterior interosseous artery",
+    "childFma": "FMA22812"
+  },
+  {
+    "parent": "left common interosseous artery",
+    "parentFma": "FMA22808",
+    "child": "left anterior interosseous artery",
+    "childFma": "FMA22813"
+  },
+  {
+    "parent": "right anterior tibial artery",
+    "parentFma": "FMA43896",
+    "child": "right dorsalis pedis artery",
+    "childFma": "FMA43916"
+  },
+  {
+    "parent": "left anterior tibial artery",
+    "parentFma": "FMA43897",
+    "child": "left dorsalis pedis artery",
+    "childFma": "FMA43917"
+  },
+  {
+    "parent": "right posterior tibial artery",
+    "parentFma": "FMA43898",
+    "child": "right medial plantar artery",
+    "childFma": "FMA43929"
+  },
+  {
+    "parent": "right posterior tibial artery",
+    "parentFma": "FMA43898",
+    "child": "right lateral plantar artery",
+    "childFma": "FMA43931"
+  },
+  {
+    "parent": "left posterior tibial artery",
+    "parentFma": "FMA43899",
+    "child": "left medial plantar artery",
+    "childFma": "FMA43930"
+  },
+  {
+    "parent": "left posterior tibial artery",
+    "parentFma": "FMA43899",
+    "child": "left lateral plantar artery",
+    "childFma": "FMA43932"
+  },
+  {
+    "parent": "right dorsalis pedis artery",
+    "parentFma": "FMA43916",
+    "child": "right lateral tarsal artery",
+    "childFma": "FMA69490"
+  },
+  {
+    "parent": "right dorsalis pedis artery",
+    "parentFma": "FMA43916",
+    "child": "right arcuate artery",
+    "childFma": "FMA69494"
+  },
+  {
+    "parent": "left dorsalis pedis artery",
+    "parentFma": "FMA43917",
+    "child": "left lateral tarsal artery",
+    "childFma": "FMA69491"
+  },
+  {
+    "parent": "left dorsalis pedis artery",
+    "parentFma": "FMA43917",
+    "child": "left arcuate artery",
+    "childFma": "FMA69495"
+  },
+  {
+    "parent": "right medial plantar artery",
+    "parentFma": "FMA43929",
+    "child": "right superficial medial plantar artery",
+    "childFma": "FMA43937"
+  },
+  {
+    "parent": "left medial plantar artery",
+    "parentFma": "FMA43930",
+    "child": "left superficial medial plantar artery",
+    "childFma": "FMA43938"
+  },
+  {
+    "parent": "basilar artery",
+    "parentFma": "FMA50542",
+    "child": "anterior inferior cerebellar artery",
+    "childFma": "FMA50544"
+  },
+  {
+    "parent": "basilar artery",
+    "parentFma": "FMA50542",
+    "child": "right superior cerebellar artery",
+    "childFma": "FMA50574"
+  },
+  {
+    "parent": "basilar artery",
+    "parentFma": "FMA50542",
+    "child": "left superior cerebellar artery",
+    "childFma": "FMA50575"
+  },
+  {
+    "parent": "right lateral occipital artery",
+    "parentFma": "FMA50643",
+    "child": "anterior temporal branch of right lateral occipital artery",
+    "childFma": "FMA50678"
+  },
+  {
+    "parent": "right lateral occipital artery",
+    "parentFma": "FMA50643",
+    "child": "middle temporal branch of right lateral occipital artery",
+    "childFma": "FMA50680"
+  },
+  {
+    "parent": "left lateral occipital artery",
+    "parentFma": "FMA50644",
+    "child": "anterior temporal branch of left lateral occipital artery",
+    "childFma": "FMA50679"
+  },
+  {
+    "parent": "left lateral occipital artery",
+    "parentFma": "FMA50644",
+    "child": "middle temporal branch of left lateral occipital artery",
+    "childFma": "FMA50681"
+  },
+  {
+    "parent": "right medial occipital artery",
+    "parentFma": "FMA50645",
+    "child": "right splenial artery",
+    "childFma": "FMA50684"
+  },
+  {
+    "parent": "left medial occipital artery",
+    "parentFma": "FMA50646",
+    "child": "left splenial artery",
+    "childFma": "FMA50685"
+  },
+  {
+    "parent": "midbrain",
+    "parentFma": "FMA61993",
+    "child": "cerebral aqueduct",
+    "childFma": "FMA78467"
+  },
+  {
+    "parent": "pancreatic duct tree",
+    "parentFma": "FMA63103",
+    "child": "pancreatic duct",
+    "childFma": "FMA10419"
+  },
+  {
+    "parent": "right femoral artery",
+    "parentFma": "FMA70249",
+    "child": "right superficial epigastric artery",
+    "childFma": "FMA20735"
+  },
+  {
+    "parent": "left femoral artery",
+    "parentFma": "FMA70250",
+    "child": "left superficial epigastric artery",
+    "childFma": "FMA20736"
+  },
+  {
+    "parent": "white matter of right cerebral hemisphere",
+    "parentFma": "FMA260791",
+    "child": "right internal capsule",
+    "childFma": "FMA72906"
+  },
+  {
+    "parent": "white matter of left cerebral hemisphere",
+    "parentFma": "FMA260794",
+    "child": "left internal capsule",
+    "childFma": "FMA72907"
+  }
+]

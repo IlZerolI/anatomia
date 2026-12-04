@@ -1,0 +1,1258 @@
+{
+  "dataset": "BodyParts3D 4.0 (PART-OF tree, polygon reduction 99%)",
+  "note": "`records` maps an atlas record to the source part names it draws. `substructures` hands a set of source parts to a child record: the parent keeps only the parts the child does not claim, and the build fails if a claim names a part that does not exist. A record listed in `skip` keeps its procedural geometry. `exclude` removes parts that another, more specific record already draws.",
+  "skip": [
+    "lungs",
+    "vertebral-column",
+    "basal-ganglia"
+  ],
+  "records": {
+    "skull": [
+      "^skull$"
+    ],
+    "mandible": [
+      "^mandible$"
+    ],
+    "atlas": [
+      "^atlas$"
+    ],
+    "axis": [
+      "^axis$"
+    ],
+    "cervical-spine": [
+      "^(third|fourth|fifth|sixth|seventh) cervical vertebra$",
+      "^intervertebral disk of (third|fourth|fifth|sixth|seventh) cervical vertebra$"
+    ],
+    "thoracic-spine": [
+      "^(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth) thoracic vertebra$",
+      "^intervertebral disk of .* thoracic vertebra$"
+    ],
+    "lumbar-spine": [
+      "^(first|second|third|fourth|fifth) lumbar vertebra$",
+      "^intervertebral disk of .* lumbar vertebra$"
+    ],
+    "intervertebral-discs": [
+      "^intervertebral disk$",
+      "^intervertebral disk of axis$",
+      "^intervertebral disk of .* (cervical|thoracic|lumbar) vertebra$"
+    ],
+    "sacrum": [
+      "^sacrum$"
+    ],
+    "rib-cage": [
+      " rib$"
+    ],
+    "sternum": [
+      "^sternum$",
+      "^body of sternum$",
+      "^manubrium$",
+      "^xiphoid process$"
+    ],
+    "clavicle": [
+      "^(left|right) clavicle$"
+    ],
+    "scapula": [
+      "^(left|right) scapula$"
+    ],
+    "humerus": [
+      "^(left|right) humerus$"
+    ],
+    "radius": [
+      "^(left|right) radius$"
+    ],
+    "ulna": [
+      "^(left|right) ulna$"
+    ],
+    "upper-limb-skeleton": [
+      "metacarpal bone$",
+      "^(proximal|middle|distal) phalanx of (left|right) (thumb|index finger|middle finger|ring finger|little finger)$"
+    ],
+    "lower-limb-skeleton": [
+      "metatarsal bone$",
+      "^(proximal|middle|distal) phalanx of (left|right) (big toe|second toe|third toe|fourth toe|little toe)$"
+    ],
+    "pelvis": [
+      "^(left|right) hip bone$"
+    ],
+    "femur": [
+      "^(left|right) femur$"
+    ],
+    "patella": [
+      "^(left|right) patella$"
+    ],
+    "tibia": [
+      "^(left|right) tibia$"
+    ],
+    "fibula": [
+      "^(left|right) fibula$"
+    ],
+    "deltoid": [],
+    "pectoralis-major": [
+      "pectoralis major$"
+    ],
+    "pectoralis-minor": [
+      "^(left|right) pectoralis minor$"
+    ],
+    "latissimus-dorsi": [],
+    "trapezius": [],
+    "rhomboid-major": [
+      "^(left|right) rhomboid major$"
+    ],
+    "rhomboid-minor": [
+      "^(left|right) rhomboid minor$"
+    ],
+    "serratus-anterior": [
+      "^(left|right) serratus anterior$"
+    ],
+    "external-oblique": [
+      "^(left|right) external oblique$"
+    ],
+    "subclavius": [
+      "^(left|right) subclavius$"
+    ],
+    "levator-scapulae": [
+      "^(left|right) levator scapulae$"
+    ],
+    "psoas-major": [
+      "^(left|right) psoas major$"
+    ],
+    "piriformis": [
+      "^(left|right) piriformis$"
+    ],
+    "obturator-internus": [
+      "^(left|right) obturator internus$"
+    ],
+    "brachialis": [
+      "^(left|right) brachialis$"
+    ],
+    "coracobrachialis": [
+      "^(left|right) coracobrachialis$"
+    ],
+    "anconeus": [
+      "^(left|right) anconeus$"
+    ],
+    "transversus-thoracis": [
+      "^(left|right) transversus thoracis$"
+    ],
+    "biceps-brachii": [],
+    "triceps-brachii": [],
+    "rectus-abdominis": [],
+    "diaphragm": [
+      "^diaphragm$"
+    ],
+    "gluteus-maximus": [],
+    "quadriceps-femoris": [],
+    "biceps-femoris": [],
+    "gastrocnemius": [],
+    "iliotibial-tract": [
+      "iliotibial tract$"
+    ],
+    "flexor-retinaculum": [
+      "flexor retinaculum of (left|right) wrist$"
+    ],
+    "calcaneal-tendon": [],
+    "eyeball": [
+      "^(left|right) (sclera|cornea|iris|lens|choroid|vitreous body)$",
+      "^anterior chamber of left eyeball$"
+    ],
+    "lacrimal-apparatus": [
+      "^(left|right) lacrimal gland$",
+      "^(left|right) nasolacrimal duct$",
+      "^(left|right) (lacrimal canaliculus|lacrimal lake|lacrimal sac)$"
+    ],
+    "brain": [
+      "^brain$"
+    ],
+    "spinal-cord": [
+      "^spinal cord$",
+      "central canal of spinal cord$"
+    ],
+    "brachial-plexus": [],
+    "median-nerve": [],
+    "sciatic-nerve": [],
+    "vagus-nerve": [],
+    "optic-nerve": [],
+    "heart": [
+      "^heart$"
+    ],
+    "right-atrium": [
+      "^right atrium$"
+    ],
+    "right-ventricle": [
+      "^right ventricle$",
+      "wall of right ventricle$",
+      "papillary muscle of right ventricle$"
+    ],
+    "left-atrium": [
+      "^left atrium$"
+    ],
+    "left-ventricle": [
+      "^left ventricle$",
+      "wall of left ventricle$",
+      "papillary muscle of left ventricle$"
+    ],
+    "tricuspid-valve": [
+      "tricuspid valve$"
+    ],
+    "pulmonary-valve": [
+      "pulmonary valve$"
+    ],
+    "mitral-valve": [
+      "mitral valve$"
+    ],
+    "aortic-valve": [
+      "aortic valve$"
+    ],
+    "aorta": [
+      "^aorta$",
+      "aorta$"
+    ],
+    "pulmonary-trunk": [
+      "pulmonary trunk$",
+      "pulmonary artery$"
+    ],
+    "superior-vena-cava": [
+      "superior vena cava$"
+    ],
+    "inferior-vena-cava": [
+      "inferior vena cava$"
+    ],
+    "azygos-vein": [
+      "^azygos vein$",
+      "^hemiazygos vein$"
+    ],
+    "nasal-cavity": [],
+    "pharynx": [],
+    "larynx": [],
+    "trachea": [
+      "^trachea$"
+    ],
+    "right-lung": [
+      "^right lung$",
+      "lobe of right lung$",
+      "upper lobe of right lung$",
+      "middle lobe of right lung$",
+      "lower lobe of right lung$"
+    ],
+    "left-lung": [
+      "^left lung$",
+      "lobe of left lung$",
+      "upper lobe of left lung$",
+      "lower lobe of left lung$"
+    ],
+    "bronchial-tree": [
+      "of right bronchial tree$",
+      "of left bronchial tree$",
+      "segmental bronchial tree$",
+      "lingular bronchial tree$",
+      "^(left|right) main bronchus"
+    ],
+    "alveoli": [],
+    "oral-cavity": [],
+    "esophagus": [
+      "^esophagus$"
+    ],
+    "stomach": [
+      "^stomach$"
+    ],
+    "small-intestine": [
+      "small intestine$"
+    ],
+    "large-intestine": [
+      "large intestine$"
+    ],
+    "liver": [
+      "^liver$",
+      "hemiliver$",
+      "lobe of liver$",
+      "^caudate lobe of liver$",
+      "^quadrate lobe of liver$"
+    ],
+    "gallbladder": [
+      "gallbladder$"
+    ],
+    "pancreas": [
+      "^pancreas$"
+    ],
+    "right-kidney": [
+      "^right kidney$"
+    ],
+    "left-kidney": [
+      "^left kidney$"
+    ],
+    "ureters": [
+      "ureter$"
+    ],
+    "bladder": [
+      "^urinary bladder$"
+    ],
+    "urethra": [
+      "^urethra$"
+    ],
+    "pituitary": [
+      "pituitary gland$"
+    ],
+    "thyroid": [
+      "thyroid gland$"
+    ],
+    "adrenal-glands": [
+      "^(left|right) adrenal gland$"
+    ],
+    "pancreatic-islets": [],
+    "uterus": [],
+    "ovary": [],
+    "testis": [],
+    "prostate": [
+      "^prostate$"
+    ],
+    "amygdala": [],
+    "anterior-cerebral-artery": [
+      "anterior cerebral artery$"
+    ],
+    "basilar-artery": [
+      "^basilar artery$"
+    ],
+    "caudate-nucleus": [],
+    "central-sulcus": [],
+    "cerebellum": [
+      "^cerebellum$"
+    ],
+    "corpus-callosum": [],
+    "cranial-nerves": [],
+    "fourth-ventricle": [
+      "^fourth ventricle$"
+    ],
+    "frontal-lobe": [
+      "^(cortex of )?(left|right) frontal lobe$"
+    ],
+    "globus-pallidus": [],
+    "hippocampus": [
+      "^(left|right) hippocampus$"
+    ],
+    "hypothalamus": [
+      "^hypothalamus$"
+    ],
+    "insula": [
+      "^(left|right) insula$"
+    ],
+    "lateral-sulcus": [],
+    "lateral-ventricles": [
+      "^(left|right) lateral ventricle$"
+    ],
+    "medulla-oblongata": [
+      "^medulla oblongata$"
+    ],
+    "meninges": [],
+    "midbrain": [
+      "^midbrain$"
+    ],
+    "middle-cerebral-artery": [
+      "middle cerebral artery$"
+    ],
+    "occipital-lobe": [
+      "^(cortex of )?(left|right) occipital lobe$"
+    ],
+    "parietal-lobe": [
+      "^(cortex of )?(left|right) parietal lobe$"
+    ],
+    "pineal-gland": [
+      "pineal body$"
+    ],
+    "pons": [
+      "^pons$"
+    ],
+    "putamen": [],
+    "temporal-lobe": [
+      "^(cortex of )?(left|right) temporal lobe$"
+    ],
+    "thalamus": [],
+    "third-ventricle": [
+      "^third ventricle$"
+    ],
+    "white-matter": [
+      "^white matter of (left|right) cerebral hemisphere$"
+    ],
+    "brachiocephalic-artery": [
+      "^brachiocephalic artery$"
+    ],
+    "common-carotid-artery": [
+      "^(left|right) common carotid artery$"
+    ],
+    "subclavian-artery": [
+      "^(left|right) subclavian artery$"
+    ],
+    "vertebral-artery": [
+      "^(left|right) vertebral artery$"
+    ],
+    "common-iliac-artery": [
+      "^(left|right) common iliac artery$"
+    ],
+    "external-iliac-artery": [
+      "^(left|right) external iliac artery$"
+    ],
+    "internal-iliac-artery": [
+      "^(left|right) internal iliac artery$"
+    ],
+    "femoral-artery": [
+      "^(left|right) femoral artery$"
+    ],
+    "brachial-artery": [
+      "^(left|right) brachial artery$"
+    ],
+    "radial-artery": [
+      "^(left|right) radial artery$"
+    ],
+    "ulnar-artery": [
+      "^(left|right) ulnar artery$"
+    ],
+    "popliteal-artery": [
+      "^(left|right) popliteal artery$"
+    ],
+    "anterior-tibial-artery": [
+      "^(left|right) anterior tibial artery$"
+    ],
+    "posterior-tibial-artery": [
+      "^(left|right) posterior tibial artery$"
+    ],
+    "dorsalis-pedis-artery": [
+      "^(left|right) dorsalis pedis artery$"
+    ],
+    "thymus": [
+      "^thymus$",
+      "lobe of thymus$"
+    ],
+    "tongue": [
+      "^tongue$"
+    ],
+    "appendix": [
+      "^appendix$"
+    ]
+  },
+  "substructures": {
+    "skull": [
+      {
+        "id": "frontal-bone",
+        "parts": [
+          "Frontal bone"
+        ]
+      },
+      {
+        "id": "parietal-bone",
+        "parts": [
+          "Left parietal bone",
+          "Right parietal bone"
+        ]
+      },
+      {
+        "id": "temporal-bone",
+        "parts": [
+          "Left temporal bone",
+          "Right temporal bone"
+        ]
+      },
+      {
+        "id": "occipital-bone",
+        "parts": [
+          "Occipital bone"
+        ]
+      },
+      {
+        "id": "sphenoid-bone",
+        "parts": [
+          "Sphenoid bone"
+        ]
+      },
+      {
+        "id": "ethmoid-bone",
+        "parts": [
+          "Ethmoid"
+        ]
+      },
+      {
+        "id": "vomer",
+        "parts": [
+          "Vomer"
+        ]
+      },
+      {
+        "id": "nasal-bone",
+        "parts": [
+          "Left nasal bone",
+          "Right nasal bone"
+        ]
+      },
+      {
+        "id": "lacrimal-bone",
+        "parts": [
+          "Left lacrimal bone",
+          "Right lacrimal bone"
+        ]
+      },
+      {
+        "id": "maxilla",
+        "parts": [
+          "Left maxilla",
+          "Right maxilla"
+        ]
+      },
+      {
+        "id": "zygomatic-bone",
+        "parts": [
+          "Left zygomatic bone",
+          "Right zygomatic bone"
+        ]
+      },
+      {
+        "id": "palatine-bone",
+        "parts": [
+          "Left palatine bone",
+          "Right palatine bone"
+        ]
+      },
+      {
+        "id": "inferior-nasal-concha",
+        "parts": [
+          "Left inferior nasal concha",
+          "Right inferior nasal concha"
+        ]
+      },
+      {
+        "id": "hyoid-bone",
+        "parts": [
+          "Hyoid bone"
+        ]
+      }
+    ],
+    "cervical-spine": [
+      {
+        "id": "c3-vertebra",
+        "parts": [
+          "Third cervical vertebra"
+        ]
+      },
+      {
+        "id": "c4-vertebra",
+        "parts": [
+          "Fourth cervical vertebra"
+        ]
+      },
+      {
+        "id": "c5-vertebra",
+        "parts": [
+          "Fifth cervical vertebra"
+        ]
+      },
+      {
+        "id": "c6-vertebra",
+        "parts": [
+          "Sixth cervical vertebra"
+        ]
+      },
+      {
+        "id": "c7-vertebra",
+        "parts": [
+          "Seventh cervical vertebra"
+        ]
+      }
+    ],
+    "thoracic-spine": [
+      {
+        "id": "t1-vertebra",
+        "parts": [
+          "First thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t2-vertebra",
+        "parts": [
+          "Second thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t3-vertebra",
+        "parts": [
+          "Third thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t4-vertebra",
+        "parts": [
+          "Fourth thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t5-vertebra",
+        "parts": [
+          "Fifth thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t6-vertebra",
+        "parts": [
+          "Sixth thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t7-vertebra",
+        "parts": [
+          "Seventh thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t8-vertebra",
+        "parts": [
+          "Eighth thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t9-vertebra",
+        "parts": [
+          "Ninth thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t10-vertebra",
+        "parts": [
+          "Tenth thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t11-vertebra",
+        "parts": [
+          "Eleventh thoracic vertebra"
+        ]
+      },
+      {
+        "id": "t12-vertebra",
+        "parts": [
+          "Twelfth thoracic vertebra"
+        ]
+      }
+    ],
+    "lumbar-spine": [
+      {
+        "id": "l1-vertebra",
+        "parts": [
+          "First lumbar vertebra"
+        ]
+      },
+      {
+        "id": "l2-vertebra",
+        "parts": [
+          "Second lumbar vertebra"
+        ]
+      },
+      {
+        "id": "l3-vertebra",
+        "parts": [
+          "Third lumbar vertebra"
+        ]
+      },
+      {
+        "id": "l4-vertebra",
+        "parts": [
+          "Fourth lumbar vertebra"
+        ]
+      },
+      {
+        "id": "l5-vertebra",
+        "parts": [
+          "Fifth lumbar vertebra"
+        ]
+      }
+    ],
+    "intervertebral-discs": [
+      {
+        "id": "intervertebral-discs",
+        "parts": [
+          "Intervertebral disk",
+          "Intervertebral disk of axis",
+          "Intervertebral disk of eighth thoracic vertebra",
+          "Intervertebral disk of eleventh thoracic vertebra",
+          "Intervertebral disk of fifth cervical vertebra",
+          "Intervertebral disk of fifth lumbar vertebra",
+          "Intervertebral disk of fifth thoracic vertebra",
+          "Intervertebral disk of first lumbar vertebra",
+          "Intervertebral disk of first thoracic vertebra",
+          "Intervertebral disk of fourth cervical vertebra",
+          "Intervertebral disk of fourth lumbar vertebra",
+          "Intervertebral disk of fourth thoracic vertebra",
+          "Intervertebral disk of ninth thoracic vertebra",
+          "Intervertebral disk of second lumbar vertebra",
+          "Intervertebral disk of second thoracic vertebra",
+          "Intervertebral disk of seventh cervical vertebra",
+          "Intervertebral disk of seventh thoracic vertebra",
+          "Intervertebral disk of sixth cervical vertebra",
+          "Intervertebral disk of sixth thoracic vertebra",
+          "Intervertebral disk of tenth thoracic vertebra",
+          "Intervertebral disk of third cervical vertebra",
+          "Intervertebral disk of third lumbar vertebra",
+          "Intervertebral disk of third thoracic vertebra"
+        ]
+      }
+    ],
+    "rib-cage": [
+      {
+        "id": "first-rib",
+        "parts": [
+          "Left first rib",
+          "Right first rib"
+        ]
+      },
+      {
+        "id": "second-rib",
+        "parts": [
+          "Left second rib",
+          "Right second rib"
+        ]
+      },
+      {
+        "id": "third-rib",
+        "parts": [
+          "Left third rib",
+          "Right third rib"
+        ]
+      },
+      {
+        "id": "fourth-rib",
+        "parts": [
+          "Left fourth rib",
+          "Right fourth rib"
+        ]
+      },
+      {
+        "id": "fifth-rib",
+        "parts": [
+          "Left fifth rib",
+          "Right fifth rib"
+        ]
+      },
+      {
+        "id": "sixth-rib",
+        "parts": [
+          "Left sixth rib",
+          "Right sixth rib"
+        ]
+      },
+      {
+        "id": "seventh-rib",
+        "parts": [
+          "Left seventh rib",
+          "Right seventh rib"
+        ]
+      },
+      {
+        "id": "eighth-rib",
+        "parts": [
+          "Left eighth rib",
+          "Right eighth rib"
+        ]
+      },
+      {
+        "id": "ninth-rib",
+        "parts": [
+          "Left ninth rib",
+          "Right ninth rib"
+        ]
+      },
+      {
+        "id": "tenth-rib",
+        "parts": [
+          "Left tenth rib",
+          "Right tenth rib"
+        ]
+      },
+      {
+        "id": "eleventh-rib",
+        "parts": [
+          "Left eleventh rib",
+          "Right eleventh rib"
+        ]
+      },
+      {
+        "id": "twelfth-rib",
+        "parts": [
+          "Left twelfth rib",
+          "Right twelfth rib"
+        ]
+      },
+      {
+        "id": "first-costal-cartilage",
+        "parts": [
+          "Left first costal cartilage",
+          "Right first costal cartilage"
+        ]
+      },
+      {
+        "id": "second-costal-cartilage",
+        "parts": [
+          "Left second costal cartilage",
+          "Right second costal cartilage"
+        ]
+      },
+      {
+        "id": "third-costal-cartilage",
+        "parts": [
+          "Left third costal cartilage",
+          "Right third costal cartilage"
+        ]
+      },
+      {
+        "id": "fourth-costal-cartilage",
+        "parts": [
+          "Left fourth costal cartilage",
+          "Right fourth costal cartilage"
+        ]
+      },
+      {
+        "id": "fifth-costal-cartilage",
+        "parts": [
+          "Left fifth costal cartilage",
+          "Right fifth costal cartilage"
+        ]
+      },
+      {
+        "id": "sixth-costal-cartilage",
+        "parts": [
+          "Left sixth costal cartilage",
+          "Right sixth costal cartilage"
+        ]
+      },
+      {
+        "id": "seventh-costal-cartilage",
+        "parts": [
+          "Left seventh costal cartilage",
+          "Right seventh costal cartilage"
+        ]
+      }
+    ],
+    "upper-limb-skeleton": [
+      {
+        "id": "scaphoid",
+        "parts": [
+          "Left scaphoid",
+          "Right scaphoid"
+        ]
+      },
+      {
+        "id": "lunate",
+        "parts": [
+          "Left lunate",
+          "Right lunate"
+        ]
+      },
+      {
+        "id": "triquetral",
+        "parts": [
+          "Left triquetral",
+          "Right triquetral"
+        ]
+      },
+      {
+        "id": "pisiform",
+        "parts": [
+          "Left pisiform",
+          "Right pisiform"
+        ]
+      },
+      {
+        "id": "trapezium",
+        "parts": [
+          "Left trapezium",
+          "Right trapezium"
+        ]
+      },
+      {
+        "id": "trapezoid",
+        "parts": [
+          "Left trapezoid",
+          "Right trapezoid"
+        ]
+      },
+      {
+        "id": "capitate",
+        "parts": [
+          "Left capitate",
+          "Right capitate"
+        ]
+      },
+      {
+        "id": "hamate",
+        "parts": [
+          "Left hamate",
+          "Right hamate"
+        ]
+      },
+      {
+        "id": "first-metacarpal",
+        "parts": [
+          "Left first metacarpal bone",
+          "Right first metacarpal bone"
+        ]
+      },
+      {
+        "id": "second-metacarpal",
+        "parts": [
+          "Left second metacarpal bone",
+          "Right second metacarpal bone"
+        ]
+      },
+      {
+        "id": "third-metacarpal",
+        "parts": [
+          "Left third metacarpal bone",
+          "Right third metacarpal bone"
+        ]
+      },
+      {
+        "id": "fourth-metacarpal",
+        "parts": [
+          "Left fourth metacarpal bone",
+          "Right fourth metacarpal bone"
+        ]
+      },
+      {
+        "id": "fifth-metacarpal",
+        "parts": [
+          "Left fifth metacarpal bone",
+          "Right fifth metacarpal bone"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-thumb",
+        "parts": [
+          "Proximal phalanx of left thumb",
+          "Proximal phalanx of right thumb"
+        ]
+      },
+      {
+        "id": "distal-phalanx-thumb",
+        "parts": [
+          "Distal phalanx of left thumb",
+          "Distal phalanx of right thumb"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-index",
+        "parts": [
+          "Proximal phalanx of left index finger",
+          "Proximal phalanx of right index finger"
+        ]
+      },
+      {
+        "id": "middle-phalanx-index",
+        "parts": [
+          "Middle phalanx of left index finger",
+          "Middle phalanx of right index finger"
+        ]
+      },
+      {
+        "id": "distal-phalanx-index",
+        "parts": [
+          "Distal phalanx of left index finger",
+          "Distal phalanx of right index finger"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-middle",
+        "parts": [
+          "Proximal phalanx of left middle finger",
+          "Proximal phalanx of right middle finger"
+        ]
+      },
+      {
+        "id": "middle-phalanx-middle",
+        "parts": [
+          "Middle phalanx of left middle finger",
+          "Middle phalanx of right middle finger"
+        ]
+      },
+      {
+        "id": "distal-phalanx-middle",
+        "parts": [
+          "Distal phalanx of left middle finger",
+          "Distal phalanx of right middle finger"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-ring",
+        "parts": [
+          "Proximal phalanx of left ring finger",
+          "Proximal phalanx of right ring finger"
+        ]
+      },
+      {
+        "id": "middle-phalanx-ring",
+        "parts": [
+          "Middle phalanx of left ring finger",
+          "Middle phalanx of right ring finger"
+        ]
+      },
+      {
+        "id": "distal-phalanx-ring",
+        "parts": [
+          "Distal phalanx of left ring finger",
+          "Distal phalanx of right ring finger"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-little",
+        "parts": [
+          "Proximal phalanx of left little finger",
+          "Proximal phalanx of right little finger"
+        ]
+      },
+      {
+        "id": "middle-phalanx-little",
+        "parts": [
+          "Middle phalanx of left little finger",
+          "Middle phalanx of right little finger"
+        ]
+      },
+      {
+        "id": "distal-phalanx-little",
+        "parts": [
+          "Distal phalanx of left little finger",
+          "Distal phalanx of right little finger"
+        ]
+      }
+    ],
+    "lower-limb-skeleton": [
+      {
+        "id": "talus",
+        "parts": [
+          "Left talus",
+          "Right talus"
+        ]
+      },
+      {
+        "id": "calcaneus",
+        "parts": [
+          "Left calcaneus",
+          "Right calcaneus"
+        ]
+      },
+      {
+        "id": "navicular",
+        "parts": [
+          "Navicular bone of left foot",
+          "Navicular bone of right foot"
+        ]
+      },
+      {
+        "id": "cuboid",
+        "parts": [
+          "Left cuboid bone",
+          "Right cuboid bone"
+        ]
+      },
+      {
+        "id": "medial-cuneiform",
+        "parts": [
+          "Left medial cuneiform bone",
+          "Right medial cuneiform bone"
+        ]
+      },
+      {
+        "id": "intermediate-cuneiform",
+        "parts": [
+          "Left intermediate cuneiform bone",
+          "Right intermediate cuneiform bone"
+        ]
+      },
+      {
+        "id": "lateral-cuneiform",
+        "parts": [
+          "Left lateral cuneiform bone",
+          "Right lateral cuneiform bone"
+        ]
+      },
+      {
+        "id": "first-metatarsal",
+        "parts": [
+          "Left first metatarsal bone",
+          "Right first metatarsal bone"
+        ]
+      },
+      {
+        "id": "second-metatarsal",
+        "parts": [
+          "Left second metatarsal bone",
+          "Right second metatarsal bone"
+        ]
+      },
+      {
+        "id": "third-metatarsal",
+        "parts": [
+          "Left third metatarsal bone",
+          "Right third metatarsal bone"
+        ]
+      },
+      {
+        "id": "fourth-metatarsal",
+        "parts": [
+          "Left fourth metatarsal bone",
+          "Right fourth metatarsal bone"
+        ]
+      },
+      {
+        "id": "fifth-metatarsal",
+        "parts": [
+          "Left fifth metatarsal bone",
+          "Right fifth metatarsal bone"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-big-toe",
+        "parts": [
+          "Proximal phalanx of left big toe",
+          "Proximal phalanx of right big toe"
+        ]
+      },
+      {
+        "id": "distal-phalanx-big-toe",
+        "parts": [
+          "Distal phalanx of left big toe",
+          "Distal phalanx of right big toe"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-second-toe",
+        "parts": [
+          "Proximal phalanx of left second toe",
+          "Proximal phalanx of right second toe"
+        ]
+      },
+      {
+        "id": "middle-phalanx-second-toe",
+        "parts": [
+          "Middle phalanx of left second toe",
+          "Middle phalanx of right second toe"
+        ]
+      },
+      {
+        "id": "distal-phalanx-second-toe",
+        "parts": [
+          "Distal phalanx of left second toe",
+          "Distal phalanx of right second toe"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-third-toe",
+        "parts": [
+          "Proximal phalanx of left third toe",
+          "Proximal phalanx of right third toe"
+        ]
+      },
+      {
+        "id": "middle-phalanx-third-toe",
+        "parts": [
+          "Middle phalanx of left third toe",
+          "Middle phalanx of right third toe"
+        ]
+      },
+      {
+        "id": "distal-phalanx-third-toe",
+        "parts": [
+          "Distal phalanx of left third toe",
+          "Distal phalanx of right third toe"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-fourth-toe",
+        "parts": [
+          "Proximal phalanx of left fourth toe",
+          "Proximal phalanx of right fourth toe"
+        ]
+      },
+      {
+        "id": "middle-phalanx-fourth-toe",
+        "parts": [
+          "Middle phalanx of left fourth toe",
+          "Middle phalanx of right fourth toe"
+        ]
+      },
+      {
+        "id": "distal-phalanx-fourth-toe",
+        "parts": [
+          "Distal phalanx of left fourth toe",
+          "Distal phalanx of right fourth toe"
+        ]
+      },
+      {
+        "id": "proximal-phalanx-little-toe",
+        "parts": [
+          "Proximal phalanx of left little toe",
+          "Proximal phalanx of right little toe"
+        ]
+      },
+      {
+        "id": "middle-phalanx-little-toe",
+        "parts": [
+          "Middle phalanx of left little toe",
+          "Middle phalanx of right little toe"
+        ]
+      },
+      {
+        "id": "distal-phalanx-little-toe",
+        "parts": [
+          "Distal phalanx of left little toe",
+          "Distal phalanx of right little toe"
+        ]
+      }
+    ],
+    "large-intestine": [
+      {
+        "id": "rectum",
+        "patterns": [
+          "^rectum$"
+        ]
+      }
+    ],
+    "small-intestine": [
+      {
+        "id": "duodenum",
+        "patterns": [
+          "^duodenum$"
+        ]
+      },
+      {
+        "id": "jejunum",
+        "patterns": [
+          "jejunum$"
+        ]
+      },
+      {
+        "id": "ileum",
+        "patterns": [
+          "ileum$"
+        ]
+      }
+    ]
+  },
+  "exclude": {
+    "heart": [
+      "atrium$",
+      "ventricle$",
+      "valve$",
+      "papillary muscle",
+      "cavity of"
+    ],
+    "rib-cage": [
+      "sternum",
+      "costal cartilage"
+    ],
+    "pelvis": [
+      "sacrum"
+    ],
+    "right-lung": [
+      "bronchial tree"
+    ],
+    "left-lung": [
+      "bronchial tree"
+    ],
+    "bronchial-tree": [
+      "^trachea$"
+    ]
+  }
+}

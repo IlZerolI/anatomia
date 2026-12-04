@@ -1,0 +1,292 @@
+import type { Structure } from '@/types/anatomy'
+import { STANDARD_REFS } from './refs'
+
+export const URINARY: Structure[] = [
+  {
+    id: 'right-kidney',
+    name: 'Right kidney',
+    latin: 'Ren dexter',
+    category: 'organ',
+    system: 'urinary',
+    region: 'abdomen',
+    view: 'body',
+    location: 'Retroperitoneal in the right upper quadrant, behind the liver and in front of the right psoas.',
+    functions: [
+      'Filters plasma and forms urine',
+      'Regulates water, sodium, potassium and acid–base balance',
+      'Secretes renin and erythropoietin and activates vitamin D',
+    ],
+    description:
+      'The right kidney lies a little lower than the left because the liver occupies the space above it. It is about 11 cm long and bean-shaped, with a cortex, a medulla of pyramids and a sinus containing the calyces and pelvis. Each kidney holds roughly one million nephrons, and the right renal artery is longer than the left because it passes behind the inferior vena cava.',
+    attributes: [
+      { label: 'Position', value: 'T12–L3, lower than the left kidney because of the liver' },
+      { label: 'Structure', value: 'Cortex, medullary pyramids, minor and major calyces, renal pelvis, sinus' },
+      { label: 'Blood supply', value: 'Right renal artery, which passes behind the inferior vena cava; segmental arteries I–V' },
+      { label: 'Drainage', value: 'Right renal vein, shorter because it runs directly into the inferior vena cava' },
+    ],
+    facts: [
+      'The kidney receives 20–25% of cardiac output, though it is under 0.5% of body weight.',
+      'The right kidney sits lower than the left, so its lower pole is less protected by the ribs — a consideration in renal biopsy.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'left-kidney', kind: 'adjacent', note: 'Contralateral pair' },
+      { id: 'aorta', kind: 'adjacent' },
+      { id: 'inferior-vena-cava', kind: 'adjacent' },
+      { id: 'ureters', kind: 'projects-to' },
+      { id: 'adrenal-glands', kind: 'adjacent' },
+      { id: 'liver', kind: 'adjacent' },
+    ],
+    parts: [
+      { shape: { kind: 'ellipsoid', radii: [0.026, 0.047, 0.02] }, position: [-0.078, 0.13, -0.048], rotation: [0, 0.2, 0.1] },
+      { shape: { kind: 'ellipsoid', radii: [0.013, 0.02, 0.014] }, position: [-0.068, 0.12, -0.036] },
+    ],
+  },
+  {
+    id: 'left-kidney',
+    name: 'Left kidney',
+    latin: 'Ren sinister',
+    category: 'organ',
+    system: 'urinary',
+    region: 'abdomen',
+    view: 'body',
+    location: 'Retroperitoneal in the left upper quadrant, behind the stomach and tail of the pancreas.',
+    functions: [
+      'Filters plasma and forms urine',
+      'Regulates water, electrolyte and acid–base balance',
+      'Secretes renin and erythropoietin and activates vitamin D',
+    ],
+    description:
+      'The left kidney lies slightly higher than the right and is closely related to the tail of the pancreas and the spleen. Its hilar structures lie in the order vein, artery and pelvis from anterior to posterior on both sides. The upper pole is covered by the diaphragm and pleura; the lower pole lies free in the pararenal fat, so an incision near it may open the pleural recess.',
+    attributes: [
+      { label: 'Position', value: 'T11–L2, higher than the right kidney' },
+      { label: 'Hilum', value: 'Renal vein anteriorly, renal artery in the middle, renal pelvis posteriorly' },
+      { label: 'Relations', value: 'Spleen, pancreas, stomach, jejunum and descending colon anteriorly' },
+      { label: 'Blood supply', value: 'Left renal artery from the abdominal aorta, usually a single vessel' },
+    ],
+    facts: [
+      'The left renal vein is longer and crosses between the aorta and the superior mesenteric artery, an important relationship in nutcracker syndrome.',
+      'The left kidney is the usual donor in living-donor transplantation when both are normal, for the longer vein.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'right-kidney', kind: 'adjacent' },
+      { id: 'aorta', kind: 'adjacent' },
+      { id: 'ureters', kind: 'projects-to' },
+      { id: 'adrenal-glands', kind: 'adjacent' },
+      { id: 'pancreas', kind: 'adjacent' },
+      { id: 'inferior-vena-cava', kind: 'adjacent' },
+    ],
+    parts: [
+      { shape: { kind: 'ellipsoid', radii: [0.026, 0.047, 0.02] }, position: [0.078, 0.14, -0.048], rotation: [0, -0.2, -0.1] },
+      { shape: { kind: 'ellipsoid', radii: [0.013, 0.02, 0.014] }, position: [0.068, 0.13, -0.036] },
+    ],
+  },
+  {
+    id: 'ureters',
+    name: 'Ureters',
+    latin: 'Ureter',
+    category: 'organ',
+    system: 'urinary',
+    region: 'abdomen',
+    view: 'body',
+    location: 'From each renal pelvis, along the psoas, over the pelvic brim and into the bladder.',
+    functions: [
+      'Propels urine from the renal pelvis to the bladder by peristalsis',
+      'Protects the kidney from bladder pressure through the oblique vesicoureteric junction',
+    ],
+    description:
+      'Each ureter is a muscular tube 25–30 cm long with a narrow lumen, lying retroperitoneally. It crosses the pelvic brim at the bifurcation of the common iliac artery and runs through the pelvic cavity to the bladder trigone. Its three constrictions — at the pelviureteric junction, at the pelvic brim and at the vesicoureteric junction — are where calculi lodge.',
+    attributes: [
+      { label: 'Length', value: 'About 25–30 cm, with a lumen of only 2–3 mm' },
+      { label: 'Course', value: 'Abdominal, pelvic and intramural parts' },
+      { label: 'Constrictions', value: 'Pelviureteric junction, pelvic brim, vesicoureteric junction' },
+      { label: 'Blood supply', value: 'Branches of the renal, gonadal, common iliac and internal iliac arteries, with a longitudinal plexus' },
+    ],
+    facts: [
+      'The ureter is the only structure crossing both the pelvic brim and the bifurcation of the common iliac artery.',
+      'In women the ureter passes below the uterine artery ("water under the bridge") near the lateral fornix of the vagina.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'right-kidney', kind: 'part-of' },
+      { id: 'left-kidney', kind: 'part-of' },
+      { id: 'bladder', kind: 'projects-to' },
+      { id: 'pelvis', kind: 'adjacent' },
+    ],
+    parts: [
+      { shape: { kind: 'tube', radius: 0.0035, points: [[0.068, 0.1, -0.036], [0.062, 0.05, -0.02], [0.05, 0.0, -0.02], [0.03, -0.02, 0.01], [0.012, -0.028, 0.03]] } },
+      { shape: { kind: 'tube', radius: 0.0035, points: [[-0.068, 0.09, -0.036], [-0.062, 0.04, -0.02], [-0.05, 0.0, -0.02], [-0.03, -0.02, 0.01], [-0.012, -0.028, 0.03]] } },
+    ],
+  },
+  {
+    id: 'bladder',
+    name: 'Urinary bladder',
+    latin: 'Vesica urinaria',
+    category: 'organ',
+    system: 'urinary',
+    region: 'pelvis',
+    view: 'body',
+    location: 'In the anterior pelvis, behind the pubic symphysis and in front of the rectum or uterus.',
+    functions: [
+      'Stores urine at low pressure until micturition',
+      'Contracts the detrusor muscle to void urine through the urethra',
+    ],
+    description:
+      'The bladder is a muscular reservoir whose shape, capacity and relations differ with filling. Its wall has a detrusor of interlacing smooth muscle, a trigone between the ureteric orifices and the internal urethral orifice, and transitional epithelium. The uvula of the bladder is a slight elevation behind the internal urethral orifice in the male.',
+    attributes: [
+      { label: 'Capacity', value: 'Comfortable filling at 300–400 mL; first desire to void around 150–250 mL' },
+      { label: 'Wall', value: 'Detrusor smooth muscle and transitional epithelium, with a smooth trigone' },
+      { label: 'Nerve supply', value: 'Pelvic splanchnic parasympathetic fibres (S2–S4) for contraction; sympathetic fibres relax the detrusor and close the internal sphincter' },
+      { label: 'Blood supply', value: 'Superior and inferior vesical arteries, with branches from the obturator and inferior gluteal arteries' },
+    ],
+    facts: [
+      'The bladder is extraperitoneal anteriorly, which is why it can be approached suprapubically without entering the peritoneal cavity.',
+      'The trigone is the only fixed part of the bladder wall, so it remains smooth as the bladder fills.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'ureters', kind: 'adjacent' },
+      { id: 'urethra', kind: 'projects-to' },
+      { id: 'pelvis', kind: 'part-of' },
+      { id: 'prostate', kind: 'adjacent' },
+      { id: 'uterus', kind: 'adjacent' },
+    ],
+    parts: [
+      { shape: { kind: 'ellipsoid', radii: [0.038, 0.032, 0.032] }, position: [0, -0.035, 0.038] },
+      { shape: { kind: 'ellipsoid', radii: [0.02, 0.014, 0.02] }, position: [0, -0.012, 0.03] },
+    ],
+  },
+  {
+    id: 'urethra',
+    name: 'Urethra',
+    latin: 'Urethra',
+    category: 'organ',
+    system: 'urinary',
+    region: 'pelvis',
+    parentId: 'bladder',
+    view: 'body',
+    location: 'From the internal urethral orifice at the bladder neck to the exterior.',
+    functions: ['Conveys urine from the bladder to the exterior', 'In the male also conveys semen'],
+    description:
+      'The urethra differs markedly between sexes. The male urethra is about 20 cm long and has prostatic, membranous, and spongy parts, passing through the prostate, the perineal membrane and the corpus spongiosum. The female urethra is only 4 cm long and lies in front of the vagina, so catheterisation follows a short, straight course.',
+    attributes: [
+      { label: 'Male parts', value: 'Prostatic (3 cm), membranous (1.5 cm), spongy (15 cm) with a navicular fossa' },
+      { label: 'Female parts', value: 'A single 4 cm tube, with external urethral orifice in the vestibule' },
+      { label: 'Sphincters', value: 'Internal urethral sphincter (smooth muscle at the bladder neck) and external urethral sphincter (striated, in the perineal membrane)' },
+      { label: 'Nerve supply', value: 'Somatic pudendal nerve to the external sphincter; autonomic fibres to the smooth muscle' },
+    ],
+    facts: [
+      'The male urethra is longer and curved, while the female urethra is short and straight — which explains the different rates of urinary infection.',
+      'The external urethral sphincter is under voluntary control and is the structure trained in pelvic floor exercises.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'bladder', kind: 'part-of' },
+      { id: 'prostate', kind: 'adjacent' },
+      { id: 'pelvis', kind: 'adjacent' },
+    ],
+    parts: [
+      { shape: { kind: 'tube', radius: 0.004, points: [[0, -0.055, 0.042], [0, -0.075, 0.046], [0, -0.088, 0.042]] } },
+    ],
+  },
+  {
+    id: 'renal-cortex',
+    name: 'Renal cortex',
+    latin: 'Cortex renis',
+    category: 'organ',
+    system: 'urinary',
+    region: 'abdomen',
+    parentId: 'right-kidney',
+    view: 'body',
+    location: 'The outer region of each kidney, beneath the renal capsule and surrounding the medullary pyramids.',
+    functions: [
+      'Contains the glomeruli where blood is filtered to form filtrate',
+      'Houses the proximal and distal convoluted tubules of the nephrons',
+    ],
+    description:
+      'The renal cortex is the outer, granular-looking layer of the kidney. It contains the renal corpuscles (glomeruli and Bowman’s capsules), the proximal and distal convoluted tubules, and the cortical collecting ducts. Cortical nephrons have their glomeruli near the surface, while juxtamedullary nephrons have long loops of Henle extending into the medulla.',
+    attributes: [
+      { label: 'Location', value: 'Outer layer of the kidney, beneath the fibrous capsule' },
+      { label: 'Contents', value: 'Glomeruli, Bowman’s capsules, proximal and distal convoluted tubules' },
+      { label: 'Blood supply', value: 'Afferent and efferent glomerular arterioles, peritubular capillaries' },
+    ],
+    facts: [
+      'The cortex receives the bulk of renal blood flow, supporting intense glomerular filtration.',
+      'Cortical nephrons make up about 85% of all nephrons; their loops of Henle are short and remain mostly in the cortex.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'right-kidney', kind: 'part-of' },
+      { id: 'left-kidney', kind: 'part-of' },
+      { id: 'nephron', kind: 'contains' },
+    ],
+    parts: [],
+  },
+  {
+    id: 'renal-medulla',
+    name: 'Renal medulla',
+    latin: 'Medulla renis',
+    category: 'organ',
+    system: 'urinary',
+    region: 'abdomen',
+    parentId: 'right-kidney',
+    view: 'body',
+    location: 'The inner region of each kidney, formed by renal pyramids separated by renal columns of cortex.',
+    functions: [
+      'Contains the loops of Henle and collecting ducts that concentrate urine',
+      'Creates the medullary osmotic gradient that allows water reabsorption',
+    ],
+    description:
+      'The renal medulla consists of 8–18 conical renal pyramids, each pointing toward the renal pelvis at its apex (renal papilla). Between the pyramids lie cortical extensions called renal columns. The loops of Henle descend into the medulla, and collecting ducts carry urine from the cortex through the medulla to the papillae and minor calyces.',
+    attributes: [
+      { label: 'Structure', value: 'Renal pyramids with renal papillae, separated by renal columns' },
+      { label: 'Contents', value: 'Loops of Henle, collecting ducts, vasa recta' },
+      { label: 'Function', value: 'Urine concentration via the countercurrent multiplier mechanism' },
+    ],
+    facts: [
+      'Juxtamedullary nephrons have long loops of Henle that dip deep into the medulla and are key to concentrating urine.',
+      'Renal papillary necrosis is damage to the papillae, classically from NSAIDs or sickle cell disease.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'right-kidney', kind: 'part-of' },
+      { id: 'left-kidney', kind: 'part-of' },
+    ],
+    parts: [],
+  },
+  {
+    id: 'nephron',
+    name: 'Nephron',
+    latin: 'Nephron',
+    category: 'organ',
+    system: 'urinary',
+    region: 'abdomen',
+    parentId: 'right-kidney',
+    view: 'body',
+    location: 'The microscopic functional unit of the kidney, with about one million nephrons in each kidney.',
+    functions: [
+      'Filters plasma at the glomerulus to form filtrate',
+      'Reabsorbs water, glucose, amino acids and ions through the tubules',
+      'Secretes waste products and excess ions into the tubular fluid',
+    ],
+    description:
+      'Each nephron consists of a renal corpuscle (glomerulus inside Bowman’s capsule) and a renal tubule (proximal convoluted tubule, loop of Henle, distal convoluted tubule). The filtrate passes through the tubule, where selective reabsorption and secretion occur, before entering the collecting duct. Cortical nephrons predominate; juxtamedullary nephrons have long loops that reach deep into the medulla.',
+    attributes: [
+      { label: 'Parts', value: 'Renal corpuscle, proximal tubule, loop of Henle, distal tubule' },
+      { label: 'Number', value: 'About 1 million nephrons per kidney' },
+      { label: 'Filtration', value: 'Glomerular filtration rate is about 125 mL/min in adults' },
+    ],
+    facts: [
+      'Nephrons do not regenerate; loss of nephrons contributes to chronic kidney disease.',
+      'Each nephron filters blood independently, but collecting ducts pool urine from many nephrons.',
+    ],
+    references: STANDARD_REFS,
+    relations: [
+      { id: 'right-kidney', kind: 'part-of' },
+      { id: 'left-kidney', kind: 'part-of' },
+      { id: 'renal-cortex', kind: 'part-of' },
+    ],
+    parts: [],
+  },
+]

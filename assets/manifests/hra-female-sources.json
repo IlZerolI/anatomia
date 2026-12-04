@@ -1,0 +1,268 @@
+[
+  {
+    "file": "3d-vh-f-skin.glb",
+    "url": "/anatomy-female/source/3d-vh-f-skin.glb",
+    "bytes": 16003176,
+    "nodes": 1,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-heart.glb",
+    "url": "/anatomy-female/source/3d-vh-f-heart.glb",
+    "bytes": 1745560,
+    "nodes": 18,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-lung.glb",
+    "url": "/anatomy-female/source/3d-vh-f-lung.glb",
+    "bytes": 23255188,
+    "nodes": 75,
+    "simplified": false
+  },
+  {
+    "file": "3d-allen-f-brain.glb",
+    "url": "/anatomy-female/source/3d-allen-f-brain.glb",
+    "bytes": 11983380,
+    "nodes": 288,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-blood-vasculature.glb",
+    "url": "/anatomy-female/source/3d-vh-f-blood-vasculature.glb",
+    "bytes": 17875996,
+    "nodes": 157,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-liver.glb",
+    "url": "/anatomy-female/source/3d-vh-f-liver.glb",
+    "bytes": 1738552,
+    "nodes": 33,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-spleen.glb",
+    "url": "/anatomy-female/source/3d-vh-f-spleen.glb",
+    "bytes": 276824,
+    "nodes": 6,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-pancreas.glb",
+    "url": "/anatomy-female/source/3d-vh-f-pancreas.glb",
+    "bytes": 714832,
+    "nodes": 6,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-kidney-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-kidney-l.glb",
+    "bytes": 1356736,
+    "nodes": 31,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-kidney-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-kidney-r.glb",
+    "bytes": 1383740,
+    "nodes": 29,
+    "simplified": false
+  },
+  {
+    "file": "3d-sbu-f-large-intestine.glb",
+    "url": "/anatomy-female/source/3d-sbu-f-large-intestine.glb",
+    "bytes": 387376,
+    "nodes": 11,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-small-intestine.glb",
+    "url": "/anatomy-female/source/3d-vh-f-small-intestine.glb",
+    "bytes": 856536,
+    "nodes": 11,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-urinary-bladder.glb",
+    "url": "/anatomy-female/source/3d-vh-f-urinary-bladder.glb",
+    "bytes": 765224,
+    "nodes": 8,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-ureter-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-ureter-l.glb",
+    "bytes": 682688,
+    "nodes": 20,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-ureter-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-ureter-r.glb",
+    "bytes": 611468,
+    "nodes": 19,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-uterus.glb",
+    "url": "/anatomy-female/source/3d-vh-f-uterus.glb",
+    "bytes": 980408,
+    "nodes": 12,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-ovary-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-ovary-l.glb",
+    "bytes": 9000,
+    "nodes": 1,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-ovary-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-ovary-r.glb",
+    "bytes": 8756,
+    "nodes": 1,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-fallopian-tube-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-fallopian-tube-l.glb",
+    "bytes": 336732,
+    "nodes": 5,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-fallopian-tube-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-fallopian-tube-r.glb",
+    "bytes": 327504,
+    "nodes": 5,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-pelvis.glb",
+    "url": "/anatomy-female/source/3d-vh-f-pelvis.glb",
+    "bytes": 1593612,
+    "nodes": 24,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-spinal-cord.glb",
+    "url": "/anatomy-female/source/3d-vh-f-spinal-cord.glb",
+    "bytes": 7657228,
+    "nodes": 30,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-trachea.glb",
+    "url": "/anatomy-female/source/3d-vh-f-trachea.glb",
+    "bytes": 729604,
+    "nodes": 3,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-main-bronchus.glb",
+    "url": "/anatomy-female/source/3d-vh-f-main-bronchus.glb",
+    "bytes": 2858852,
+    "nodes": 5,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-larynx.glb",
+    "url": "/anatomy-female/source/3d-vh-f-larynx.glb",
+    "bytes": 463320,
+    "nodes": 11,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-mouth.glb",
+    "url": "/anatomy-female/source/3d-vh-f-mouth.glb",
+    "bytes": 103690760,
+    "nodes": 32,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-manubrium.glb",
+    "url": "/anatomy-female/source/3d-vh-f-manubrium.glb",
+    "bytes": 132652,
+    "nodes": 2,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-knee-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-knee-l.glb",
+    "bytes": 348328,
+    "nodes": 22,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-knee-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-knee-r.glb",
+    "bytes": 348376,
+    "nodes": 22,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-thymus.glb",
+    "url": "/anatomy-female/source/3d-vh-f-thymus.glb",
+    "bytes": 71968,
+    "nodes": 3,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-mammary-gland-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-mammary-gland-l.glb",
+    "bytes": 13727256,
+    "nodes": 12,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-mammary-gland-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-mammary-gland-r.glb",
+    "bytes": 24388580,
+    "nodes": 9,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-eye-l.glb",
+    "url": "/anatomy-female/source/3d-vh-f-eye-l.glb",
+    "bytes": 27462656,
+    "nodes": 25,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-eye-r.glb",
+    "url": "/anatomy-female/source/3d-vh-f-eye-r.glb",
+    "bytes": 20697640,
+    "nodes": 25,
+    "simplified": false
+  },
+  {
+    "file": "3d-nih-f-lymph-node.glb",
+    "url": "/anatomy-female/source/3d-nih-f-lymph-node.glb",
+    "bytes": 4542968,
+    "nodes": 8,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-omentum.glb",
+    "url": "/anatomy-female/source/3d-vh-f-omentum.glb",
+    "bytes": 5931032,
+    "nodes": 2,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-adipose.glb",
+    "url": "/anatomy-female/source/3d-vh-f-adipose.glb",
+    "bytes": 695648,
+    "nodes": 4,
+    "simplified": false
+  },
+  {
+    "file": "3d-vh-f-intervertebral-disk.glb",
+    "url": "/anatomy-female/source/3d-vh-f-intervertebral-disk.glb",
+    "bytes": 48436136,
+    "nodes": 56,
+    "simplified": false
+  }
+]

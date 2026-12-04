@@ -1,0 +1,194 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-abyss: #080b10;
+  --color-deep: #0d121a;
+  --color-panel: #111923;
+  --color-line: #202b38;
+  --color-ink: #e8edf4;
+  --color-muted: #8995a5;
+
+  --color-cyan: #54c8e8;
+  --color-violet: #9879f5;
+  --color-amber: #e8b45a;
+  --color-rose: #e8738f;
+  --color-jade: #5fd3a8;
+  --color-azure: #6c9ce8;
+  --color-orange: #e8935a;
+  --color-lilac: #c48ee8;
+  --color-teal: #4fb8b0;
+  --color-slateblue: #8d9bb5;
+
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+
+  --radius-panel: 6px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-abyss);
+    /* Two very low-key light sources behind the chrome: a cool one at the top
+       and a violet one low right. They are only visible at the panel edges,
+       which is the point — the shell should feel lit, not filled. */
+    background-image:
+      radial-gradient(ellipse 110% 70% at 50% -18%, rgba(84, 200, 232, 0.07), transparent 62%),
+      radial-gradient(ellipse 80% 65% at 85% 112%, rgba(152, 121, 245, 0.06), transparent 66%);
+    background-attachment: fixed;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.012em;
+  }
+
+  ::placeholder {
+    color: color-mix(in oklab, var(--color-muted) 72%, transparent);
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-cyan) 35%, transparent);
+    color: #fff;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #253243 transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #2a394d, #1e2937);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 8px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #365068, #263547);
+  }
+
+  /* A press that is felt rather than seen: a hundredth of a rem of travel. */
+  button:active:not(:disabled) {
+    transform: translateY(0.5px);
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+
+  input,
+  textarea,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-cyan);
+    outline-offset: 1px;
+  }
+}
+
+@utility panel-surface {
+  background-color: var(--color-deep);
+  border-color: var(--color-line);
+  /* Panels sit above the abyss, so they get a one-pixel top light and a soft
+     drop shadow instead of a flat fill. */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.035),
+    0 18px 40px -28px rgba(0, 0, 0, 0.9);
+}
+
+@utility label-caps {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+/* A faint laboratory grid behind the viewport. */
+.viewport-grid {
+  background-image:
+    /* a soft pool of light behind the figure, then the laboratory grid */
+    radial-gradient(ellipse 46% 42% at 50% 44%, rgba(84, 200, 232, 0.055), transparent 70%),
+    linear-gradient(to right, rgba(32, 43, 56, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 43, 56, 0.35) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 44px, 44px 44px;
+  mask-image: radial-gradient(circle at 50% 45%, black 20%, transparent 78%);
+}
+
+/* Corner shadow over the viewport, so the model sits inside a box rather than
+   floating on a flat field. */
+.viewport-frame {
+  background: radial-gradient(
+    ellipse 78% 76% at 50% 46%,
+    transparent 55%,
+    rgba(4, 7, 10, 0.55) 100%
+  );
+}
+
+/* Brain explorer: a soft vignette instead of the body grid, so no grid line
+   crosses the brain and there is no platform under it. */
+.viewport-vignette {
+  background:
+    radial-gradient(ellipse 62% 56% at 50% 44%, rgba(24, 34, 46, 0.32), transparent 70%),
+    radial-gradient(ellipse 75% 70% at 50% 48%, transparent 40%, rgba(4, 7, 10, 0.62) 100%);
+}
+
+.hairline {
+  border-color: color-mix(in oklab, var(--color-line) 85%, transparent);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 0 1px rgba(84, 200, 232, 0.35), 0 0 22px -6px rgba(84, 200, 232, 0.55);
+}
+
+.animate-in-fade {
+  animation: fade-slide 0.28s ease-out both;
+}
+
+@keyframes fade-slide {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-in-fade {
+    animation: none;
+  }
+}
